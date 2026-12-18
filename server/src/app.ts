@@ -28,7 +28,13 @@ app.use(
     extended: true,
   })
 );
-
+app.get('/api/health', (req, res) => {
+  res.json({
+    status: 'OK',
+    message: 'Your API is running',
+    timestamp: new Date().toISOString()
+  });
+});
 app.get("/api/v1/health", (_req, res) => {
   res.status(200).json({
     success: true,

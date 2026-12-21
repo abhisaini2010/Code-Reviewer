@@ -1257,11 +1257,11 @@ const handleGitHubRepositoryChat = async () => {
 
               <div className="min-w-0 text-left">
                 <h1 className="truncate text-sm font-bold tracking-tight sm:text-lg">
-                  AI Code Reviewer
+                  Repo Lens
                 </h1>
 
                 <p className="hidden text-xs text-slate-400 sm:block">
-                  Write Better Code with AI
+                  Examine tour guthub repository 
                 </p>
               </div>
             </button>
